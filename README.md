@@ -2,10 +2,6 @@
 
 ---
 
-> **Backup/clone of [MarshMeadow/SpotX-Guide](https://github.com/MarshMeadow/SpotX-Guide)** — mirrored copy for archival; development happens on the original repo.
-
----
-
   <p align="center">
   <a href="https://github.com/SpotX-Official/SpotX/releases"><img src="https://spotx-official.github.io/images/logos/logo.png" />
 </p>
